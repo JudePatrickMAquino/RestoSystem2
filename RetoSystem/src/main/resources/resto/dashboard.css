@@ -1,0 +1,142 @@
+/* Color palette */
+:root {
+    -base: #0f0f10; /* deep charcoal */
+    -panel: #141416; /* panel background */
+    -text: #e5e5e7; /* light gray */
+    -muted: #b3b3b6;
+    -gold: #D4AF37; /* primary gold */
+    -gold-dark: #b6912a;
+    -accent: #8B6F1F; /* golden brown */
+    -success: #50C878;
+    -danger: #E74C3C;
+}
+
+.dark-root {
+    -fx-background-color: -base;
+}
+
+.navbar {
+    -fx-padding: 14 18;
+    -fx-background-color: linear-gradient(to right, -gold, -accent);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 18, 0.3, 0, 4);
+    -fx-alignment: CENTER_LEFT;
+}
+
+.navbar-title {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.sidebar {
+    -fx-padding: 16;
+    -fx-background-color: -panel;
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 16, 0.35, 0, 4);
+}
+
+.section-title {
+    -fx-font-size: 16px;
+    -fx-text-fill: -text;
+    -fx-font-weight: bold;
+}
+
+.gallery {
+    -fx-padding: 24;
+    -fx-background-color: -base;
+}
+
+.card {
+    -fx-background-color: -panel;
+    -fx-background-radius: 12;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 12, 0.3, 0, 4);
+}
+
+.toolbar {
+    -fx-padding: 10 16;
+    -fx-background-color: transparent;
+}
+
+.btn {
+    -fx-background-radius: 10;
+    -fx-padding: 10 16;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+}
+
+.btn-primary {
+    -fx-background-color: -gold;
+    -fx-text-fill: #1a1a1a;
+}
+
+.btn-primary:hover {
+    -fx-background-color: -gold-dark;
+    -fx-effect: dropshadow(gaussian, rgba(212,175,55,0.45), 16, 0.35, 0, 4);
+}
+
+.btn-outline {
+    -fx-background-color: transparent;
+    -fx-border-color: white;
+    -fx-text-fill: white;
+    -fx-border-radius: 10;
+}
+
+.btn-outline:hover {
+    -fx-background-color: rgba(255,255,255,0.20);
+}
+
+.btn-outline-dark {
+    -fx-background-color: transparent;
+    -fx-border-color: #111111;
+    -fx-text-fill: #111111;
+    -fx-border-radius: 10;
+}
+
+.btn-outline-dark:hover {
+    -fx-background-color: rgba(17,17,17,0.08);
+}
+
+.btn-danger {
+    -fx-background-color: -danger;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+}
+
+.menu-image {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.45), 14, 0.35, 0, 4);
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: rgba(212,175,55,0.35);
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.menu-image:hover {
+    -fx-effect: dropshadow(gaussian, rgba(212,175,55,0.55), 18, 0.4, 0, 5);
+}
+.product-card {
+    -fx-background-color: -panel;
+    -fx-background-radius: 12;
+    -fx-padding: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 16, 0.35, 0, 4);
+}
+.product-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(212,175,55,0.55), 18, 0.4, 0, 5);
+    -fx-border-color: -gold;
+    -fx-border-radius: 12;
+}
+.product-title {
+    -fx-font-weight: 700;
+    -fx-text-fill: #111111; /* black for white card */
+}
+.product-price {
+    -fx-text-fill: #111111; /* black for white card */
+    -fx-font-weight: 700;
+}
+.cart-row {
+    -fx-padding: 8;
+    -fx-background-color: -panel;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 12, 0.35, 0, 3);
+}

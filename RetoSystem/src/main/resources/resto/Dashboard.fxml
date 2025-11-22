@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="resto.DashboardController" prefWidth="900.0" prefHeight="600.0" stylesheets="@dashboard.css" styleClass="dark-root">
+  <top>
+    <HBox spacing="10.0" BorderPane.alignment="CENTER" styleClass="navbar">
+      <children>
+        <Label fx:id="title" text="Admin Dashboard" styleClass="navbar-title" />
+        <HBox HBox.hgrow="ALWAYS" />
+        <Button fx:id="registerViewBtn" text="Register/Collect" onAction="#showRegisterView" styleClass="btn btn-outline" />
+        <Button fx:id="buyViewBtn" text="Buy Registered Items" onAction="#showBuyView" styleClass="btn btn-outline" />
+        <Button fx:id="purchaseHistoryBtn" text="Purchase History" onAction="#showPurchaseHistory" styleClass="btn btn-outline" />
+        <Button fx:id="sellingHistoryBtn" text="Selling History" onAction="#showSellingHistory" styleClass="btn btn-outline" />
+        <Button fx:id="walletBtn" text="Wallet" onAction="#showWallet" styleClass="btn btn-outline" />
+        <Button fx:id="logoutBtn" text="Logout" onAction="#logout" styleClass="btn btn-outline" />
+      </children>
+    </HBox>
+  </top>
+  <center>
+    <VBox spacing="12.0" styleClass="gallery">
+      <children>
+        <HBox spacing="10.0">
+          <children>
+            <TextField fx:id="searchField" promptText="Search products" />
+            <Button text="Search" onAction="#searchProducts" styleClass="btn btn-outline" />
+          </children>
+        </HBox>
+        <ScrollPane fx:id="registerScroll" fitToWidth="true" fitToHeight="true" pannable="true" visible="true">
+          <content>
+            <TilePane fx:id="productGrid" hgap="16.0" vgap="16.0" prefColumns="3" />
+          </content>
+        </ScrollPane>
+        <ScrollPane fx:id="buyScroll" fitToWidth="true" fitToHeight="true" pannable="true" visible="false">
+          <content>
+            <TilePane fx:id="marketGrid" hgap="16.0" vgap="16.0" prefColumns="3" />
+          </content>
+        </ScrollPane>
+        <HBox spacing="10.0" styleClass="toolbar">
+          <children>
+            <Button fx:id="addImageBtn" text="➕ Add Image" onAction="#addImage" styleClass="btn btn-primary" />
+            <Button fx:id="removeSelectedBtn" text="🗑 Remove Selected" onAction="#removeSelected" styleClass="btn btn-danger" disable="true" />
+            <Button fx:id="collectBtn" text="Collect Earnings" onAction="#collectEarnings" styleClass="btn btn-primary" />
+          </children>
+        </HBox>
+      </children>
+    </VBox>
+  </center>
+  <right>
+    <ScrollPane fx:id="cartPane" fitToWidth="true" visible="true">
+      <content>
+        <VBox spacing="12.0" prefWidth="280.0" styleClass="sidebar">
+          <children>
+            <HBox spacing="8.0">
+              <children>
+                <Label text="🛒" />
+                <Label text="Cart" styleClass="section-title" />
+              </children>
+            </HBox>
+            <ListView fx:id="cart" prefHeight="420.0" styleClass="card" />
+            <Label fx:id="emptyCartLabel" text="Your cart is empty" visible="false" />
+            <HBox spacing="8.0">
+              <children>
+                <Label text="Total:" />
+                <Label fx:id="totalLabel" styleClass="section-title" />
+              </children>
+            </HBox>
+            <Button fx:id="placeOrderBtn" text="Place Order ✓" onAction="#placeOrder" styleClass="btn btn-primary" />
+          </children>
+        </VBox>
+      </content>
+    </ScrollPane>
+  </right>
+  <bottom>
+    <HBox spacing="10.0" BorderPane.alignment="CENTER" styleClass="toolbar">
+      <children>
+        <Label text="Welcome! Manage products and orders here." />
+      </children>
+    </HBox>
+  </bottom>
+</BorderPane>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="415.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="resto.RestoController">
+  <center>
+    <HBox fx:id="mainBox" spacing="0.0" BorderPane.alignment="CENTER">
+      <children>
+        <AnchorPane fx:id="si_loginForm" HBox.hgrow="ALWAYS" prefHeight="415.0">
+          <children>
+            <Label layoutX="60.0" layoutY="40.0" text="Login Account">
+              <font>
+                <Font size="20.0" />
+              </font>
+            </Label>
+            <TextField fx:id="si_username" layoutX="60.0" layoutY="124.0" prefWidth="260.0" promptText="Username" />
+            <PasswordField fx:id="si_password" layoutX="60.0" layoutY="160.0" prefWidth="260.0" promptText="Password" />
+            <Hyperlink fx:id="si_forgotPass" layoutX="60.0" layoutY="195.0" text="Forgot Password?" />
+            <Button fx:id="si_loginBtn" layoutX="60.0" layoutY="240.0" prefWidth="260.0" text="Login" />
+            <Button fx:id="loginDontBtn" layoutX="60.0" layoutY="285.0" prefWidth="260.0" text="Don't have an account?" onAction="#swapToRegisterLeft" style="-fx-background-color: transparent; -fx-border-color: #00bfff; -fx-border-radius: 4; -fx-text-fill: #00bfff;" />
+          </children>
+        </AnchorPane>
+        <AnchorPane fx:id="si_leftRegister" HBox.hgrow="ALWAYS" prefHeight="415.0">
+          <children>
+            <Label layoutX="60.0" layoutY="40.0" text="Register Account">
+              <font>
+                <Font size="20.0" />
+              </font>
+            </Label>
+            <TextField fx:id="si_leftUser" layoutX="60.0" layoutY="124.0" prefWidth="260.0" promptText="Username" />
+            <PasswordField fx:id="si_leftPass" layoutX="60.0" layoutY="160.0" prefWidth="260.0" promptText="Password" />
+            <ComboBox fx:id="si_leftQues" layoutX="60.0" layoutY="195.0" prefWidth="260.0" />
+            <TextField fx:id="si_leftAns" layoutX="60.0" layoutY="230.0" prefWidth="260.0" promptText="Answer" />
+            <Button fx:id="si_leftSign" layoutX="60.0" layoutY="270.0" prefWidth="260.0" text="Sign Up" />
+            <Button fx:id="regAlreadyBtn" layoutX="60.0" layoutY="315.0" prefWidth="260.0" text="Already have an account?" onAction="#swapToLoginLeft" style="-fx-background-color: transparent; -fx-border-color: #00bfff; -fx-border-radius: 4; -fx-text-fill: #00bfff;" />
+          </children>
+        </AnchorPane>
+      </children>
+    </HBox>
+  </center>
+</BorderPane>
